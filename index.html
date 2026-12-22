@@ -32,25 +32,26 @@
     }
     .logo-wrap {
       text-align: center;
-      background: #f9fafb;
+      background: #f8f8f8;
       border: 1px solid #f1f5f9;
-      padding: 12px 10px;
+      padding: 14px 12px;
       border-radius: 4px;
       margin-bottom: 18px;
     }
     .brand-main {
-      font-size: 30px;
-      font-weight: 800;
-      line-height: 1.05;
-      color: #d91b8c;
-      letter-spacing: -0.4px;
+      font-size: 34px;
+      font-weight: 900;
+      line-height: 1.02;
+      color: #cf1488;
+      letter-spacing: 0.3px;
+      text-shadow: 0 1px 0 #7a3b2e;
     }
     .brand-sub {
       font-size: 13px;
       font-weight: 800;
-      color: #0f172a;
-      margin-top: 2px;
-      letter-spacing: 0.2px;
+      color: #0b0f17;
+      margin-top: 3px;
+      letter-spacing: 0.1px;
     }
     .badge-row {
       text-align: center;
@@ -151,7 +152,6 @@
       text-transform: uppercase;
       line-height: 1.45;
       text-align: center;
-      text-decoration: none;
       cursor: pointer;
       margin-bottom: 18px;
     }
@@ -165,63 +165,214 @@
       color: #6b7280;
       margin: 0;
     }
+
+    /* Verify Another Certificate View */
+    .search-view {
+      display: none;
+    }
+    .search-view.active {
+      display: block;
+    }
+    .cert-view.hidden {
+      display: none;
+    }
+    .alert-box {
+      background: #fdf2f2;
+      border-left: 4px solid #dc2626;
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #374151;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.45;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+    .alert-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #1f2937;
+      flex-shrink: 0;
+    }
+    .input-label {
+      display: block;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 12px;
+    }
+    .cert-input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 16px;
+      color: #1f2937;
+      background: #ffffff;
+      border: 2px solid #93c5fd;
+      border-radius: 8px;
+      outline: none;
+      margin-bottom: 18px;
+    }
+    .cert-input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .cert-input::placeholder {
+      color: #9ca3af;
+    }
+    .submit-verify-btn {
+      display: block;
+      width: 100%;
+      background: #0563e8;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+    .submit-verify-btn:hover {
+      background: #0450be;
+    }
+    .back-link-btn {
+      display: block;
+      width: 100%;
+      background: transparent;
+      color: #4b5563;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .back-link-btn:hover {
+      background: #f9fafb;
+    }
   </style>
 </head>
 <body>
   <div class="card-shell">
     <div class="top-bar"></div>
     <div class="card-body">
-      <div class="logo-wrap">
-        <div class="brand-main">EHS Expert</div>
-        <div class="brand-sub">-Training &amp; Consultancy</div>
-      </div>
 
-      <div class="badge-row">
-        <span class="valid-pill">VALID CERTIFICATE</span>
-      </div>
+      <!-- Main Certificate View -->
+      <div class="cert-view" id="certView">
+        <div class="logo-wrap">
+          <div class="brand-main">EHS Expert</div>
+          <div class="brand-sub">-Training &amp; Consultancy</div>
+        </div>
 
-      <div class="heading-block">
-        <h1>Certificate Verification</h1>
-      </div>
+        <div class="badge-row">
+          <span class="valid-pill">VALID CERTIFICATE</span>
+        </div>
 
-      <p class="intro-text">
-        This is a valid certificate. Please ensure that the details on the printed certificate match the verified details below.
-      </p>
+        <div class="heading-block">
+          <h1>Certificate Verification</h1>
+        </div>
 
-      <div class="details-box">
-        <div class="detail-item">
-          <span class="check-icon">✓</span>
-          <div>
-            <span class="holder-name">Md Hasibul Hossain santo</span>
-            has successfully completed the certificate in International Level 2 Award in Fire Safety from EHS Expert - Training &amp; Consultancy
+        <p class="intro-text">
+          This is a valid certificate. Please ensure that the details on the printed certificate match the verified details below.
+        </p>
+
+        <div class="details-box">
+          <div class="detail-item">
+            <span class="check-icon">✓</span>
+            <div>
+              <span class="holder-name">Md Hasibul Hossain santo</span>
+              has successfully completed the certificate in International Level 2 Award in Fire Safety from EHS Expert - Training &amp; Consultancy
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <span class="check-icon">✓</span>
+            <div>
+              <span class="field-title">Qualification Name:</span>
+              International Level 2 Award in Fire Safety
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <span class="check-icon">✓</span>
+            <div>
+              <span class="field-title">Certificate Number:</span>
+              EETC-0003406
+            </div>
           </div>
         </div>
 
-        <div class="detail-item">
-          <span class="check-icon">✓</span>
-          <div>
-            <span class="field-title">Qualification Name:</span>
-            International Level 2 Award in Fire Safety
-          </div>
-        </div>
+        <button type="button" class="verify-btn" onclick="openVerifySearch()">
+          VERIFY ANOTHER<br />CERTIFICATE
+        </button>
 
-        <div class="detail-item">
-          <span class="check-icon">✓</span>
-          <div>
-            <span class="field-title">Certificate Number:</span>
-            EETC-0003406
-          </div>
-        </div>
+        <p class="footer-copy">
+          This certificate can be verified online at any time. For verification issues, please contact the issuing authority.
+        </p>
       </div>
 
-      <a class="verify-btn" href="https://ehsexperttc.com/search?id=EETC-0003408">
-        VERIFY ANOTHER<br />CERTIFICATE
-      </a>
+      <!-- Verify Another Certificate View -->
+      <div class="search-view" id="searchView">
+        <div class="heading-block">
+          <h1>Certificate Verification</h1>
+        </div>
 
-      <p class="footer-copy">
-        This certificate can be verified online at any time. For verification issues, please contact the issuing authority.
-      </p>
+        <div class="alert-box" id="alertBox">
+          <span class="alert-dot"></span>
+          <span>Invalid, This Number Not Match<br />On Our System</span>
+        </div>
+
+        <label class="input-label" for="certNumberInput">Enter Certificate Number</label>
+        <input
+          type="text"
+          id="certNumberInput"
+          class="cert-input"
+          placeholder="e.g. CERT-123456"
+          autocomplete="off"
+        />
+
+        <button type="button" class="submit-verify-btn" onclick="handleCertificateCheck()">
+          VERIFY CERTIFICATE
+        </button>
+
+        <button type="button" class="back-link-btn" onclick="backToCertificate()">
+          Back to Certificate (EETC-0003406)
+        </button>
+      </div>
+
     </div>
   </div>
+
+  <script>
+    function openVerifySearch() {
+      document.getElementById("certView").classList.add("hidden");
+      document.getElementById("searchView").classList.add("active");
+      document.getElementById("certNumberInput").value = "";
+      document.getElementById("certNumberInput").focus();
+    }
+
+    function backToCertificate() {
+      document.getElementById("searchView").classList.remove("active");
+      document.getElementById("certView").classList.remove("hidden");
+    }
+
+    function handleCertificateCheck() {
+      const val = document.getElementById("certNumberInput").value.trim().toUpperCase();
+      if (val === "EETC-0003406") {
+        backToCertificate();
+      } else {
+        const alertBox = document.getElementById("alertBox");
+        alertBox.style.display = "flex";
+        alertBox.innerHTML = '<span class="alert-dot"></span><span>Invalid, This Number Not Match<br />On Our System</span>';
+      }
+    }
+  </script>
 </body>
 </html>
